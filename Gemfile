@@ -191,15 +191,15 @@ gem "puma", "~> 6.5"
 gem "puma-plugin-statsd", "~> 2.0"
 gem "rack-timeout", "~> 0.7.0", require: "rack/timeout/base"
 
-gem "nokogiri", "~> 1.18.1"
+gem "nokogiri", "~> 1.18.9"
 
-gem "carrierwave", "~> 1.3.4"
+gem "carrierwave", "~> 2.2.6"
 gem "carrierwave_direct", "~> 2.1.0"
 gem "fog-aws"
 
 gem "aws-sdk-core", "~> 3.107"
 # File upload via fog + screenshots on travis
-gem "aws-sdk-s3", "~> 1.91"
+gem "aws-sdk-s3", "~> 1.208"
 
 gem "openproject-token", "~> 5.0"
 
